@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <title>Photo Category</title>
+</head>
+<body>
+    <header>
+        <h2>{{ category }}</h2>
+    </header>
+    <hr>
+    <main>
+        <div class="gallery">
+            {% for photo in photos %}
+                {% if category %}
+                    <img src="{{ photo.urls.small }}" alt="{{ photo.alt_description }}">
+                {% else %}
+                    <h3>Enter category.</h3>
+                {% endif %}
+            {% endfor %}
+        </div>
+    </main>
+</body>
+</html>
