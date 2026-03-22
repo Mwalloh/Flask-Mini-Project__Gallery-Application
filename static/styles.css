@@ -1,0 +1,21 @@
+body {
+    background-color: beige;
+}
+
+h2 {
+    text-transform: capitalize;
+    font-size: 60px;
+    text-shadow: 5px 5px 8px gray;
+}
+
+.gallery {
+    column-count: 3;
+    column-gap: 5px;
+    margin-top: 20px;
+}
+
+img {
+    break-inside: avoid;
+    margin-bottom: 10px;
+    width: 100%;
+}

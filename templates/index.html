@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Flask Gallery</title>
+
+        <style>
+            body {
+                background-color: whitesmoke;
+            }
+
+            h1 {
+                text-align: center;
+                font-size: 55px;
+                text-transform: uppercase;
+                font-family: 'Elsie', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-weight: 800;
+                text-shadow: 5px 5px 5px gray;
+            }
+
+            nav {
+                display: grid;
+                grid-template-columns: repeat(3, 450px);
+                justify-content: center;
+                align-items: center;
+                gap: 2rem;
+            }
+
+            a {
+                display: inline-block;
+                transition: transform 0.3s ease;
+                margin-top: 40px;
+                font-size: 33px;
+                font-family: 'Righteous', Verdana, Geneva, Tahoma, sans-serif;
+                border: transparent;
+                border-radius: 50px 10px 50px 10px;
+                padding: 40px;
+                max-width: 100%;
+                text-align: center;
+                text-decoration: none;
+                box-shadow: 5px 5px 15px 5px rgba(128, 128, 128, 0.7);
+
+            }
+
+            #nature {
+                background-color: green;
+                color: white;
+            }
+
+            #nature:hover {
+                background-color: darkgreen;
+            }
+
+            #tech {
+                background-color: blue;
+                color: white;
+            }
+
+            #tech:hover {
+                background-color: darkblue;
+            }
+
+            #VR {
+                background-color: orange;
+                color: white;
+            }
+
+            #VR:hover {
+                background-color: darkorange;
+            }
+
+            #plane {
+                background-color: beige;
+                color: black;
+            }
+
+            #plane:hover {
+                background-color: burlywood;
+                color: white;
+            }
+
+            #cars {
+                background-color: pink;
+                color: white;
+            }
+
+            #cars:hover {
+                background-color: hotpink;
+            }
+
+            #pilot {
+                background-color: plum;
+                color: white;
+            }
+
+            #pilot:hover {
+                background-color: purple;
+            }
+
+            #ship {
+                background-color: aquamarine;
+                color: white;
+            }
+
+            #ship:hover {
+                background-color:  aqua;
+            }
+
+            #scuba-diving {
+                background-color: indianred;
+                color: white;
+            }
+
+            #scuba-diving:hover {
+                background-color: red;
+            }
+
+            #sky-scrapper {
+                background-color: cyan;
+                color: white;
+            }
+
+            #sky-scrapper:hover {
+                background-color: darkcyan;
+            }
+
+            a:hover {
+                cursor: pointer;
+                transform: translateY(-4px) scale(1.08);
+            }
+        </style>
+	</head>
+	<body>
+        <header>
+            <h1>Image Gallery</h1>
+            <hr>
+            <nav>
+                <a href="/category/nature" id="nature">Nature</a>
+                <a href="/category/technology" id="tech">Technology</a>
+                <a href="/category/VR" id="VR">Visual Reality</a>
+                <a href="/category/plane" id="plane">Air Planes</a>
+                <a href="/category/cars" id="cars">Cars</a>
+                <a href="/category/pilot" id="pilot">Pilots</a>
+                <a href="/category/ship" id="ship">Ships</a>
+                <a href="/category/scubadiving" id="scuba-diving">Scuba Diving</a>
+                <a href="/category/skyscrapper" id="sky-scrapper">Sky scrapper</a>
+            </nav>
+        </header>
+        
+    </body>
+</html>
